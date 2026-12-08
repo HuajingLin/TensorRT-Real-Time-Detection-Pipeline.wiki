@@ -32,6 +32,3 @@ frames measured: 617, throughput: 253.8 FPS
 ```
 <img width="1350" height="360" alt="stage_breakdown0" src="https://github.com/user-attachments/assets/1e377b53-7f1d-4d7f-9048-675cea010598" />
 <img width="877" height="824" alt="Screenshot 2026-12-03 150530" src="https://github.com/user-attachments/assets/33c6138f-e590-4c9a-ac9f-48ab2934bfc2" />
-
-https://github.com/user-attachments/assets/13bd4f96-3c08-44e4-8288-4d46aed2fdba
-
