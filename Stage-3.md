@@ -69,5 +69,6 @@ E: 50 vs. 500 images | 25.43 vs. 25.00 (no difference) | The amount of calibrati
 D: 216 video frames  | 6.69 mAP (−32)                  | The variety of calibration data matters enormously
 ```
 
+This can be further confirmed:  
 FP16 is the right choice for this model on this GPU T4.
 
