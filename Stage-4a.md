@@ -171,7 +171,7 @@ end_to_end         9.237     7.459    18.826    25.108
 frames measured: 617, throughput: 390.3 FPS
 avg detections/frame: 0.6
 per-frame timings: mt_gpupost.csv, timeline: tl_gpupost.csv
-```
 
 # python scripts/plot_timeline.py cpu_post=tl_cpupost.csv gpu_post=tl_gpupost.csv --frames 12   
+```
 <img width="1024" height="375" alt="timeline - Copy" src="https://github.com/user-attachments/assets/7a184e50-4a2b-40ae-a313-c74d906b4813" />
