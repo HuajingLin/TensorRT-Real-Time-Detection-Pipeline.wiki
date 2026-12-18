@@ -1,4 +1,6 @@
 # ByteTrack tracking 
+<img width="1024" height="515" alt="Screenshot 2026-12-18 124208" src="https://github.com/user-attachments/assets/e45d5b76-1d76-46c5-a49e-febe97924777" />
+
 ## Tracking cost in the serial pipeline, and an output video with track IDs
 ```
 # wget -q -O test.mp4 https://github.com/intel-iot-devkit/sample-videos/raw/master/person-bicycle-car-detection.mp4
