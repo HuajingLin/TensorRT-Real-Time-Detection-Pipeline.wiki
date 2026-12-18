@@ -1,3 +1,4 @@
+# NVDEC hardware decoding
 ## 1. Does NVDEC feed the network the same picture?
 ```diff
 # ./build/compare_decode --engine yolo11n_fp16.engine --input test.mp4 --frames 200
